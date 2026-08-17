@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_price_regression_anova",
+  "source_file": "BUAN6337_PROJECT_GROUP 3.sas",
+  "source_blob_sha": "abc39da2ef0809e0dc9423bd02ed22a0d4de5f57",
+  "source_commit": "235cb7a5e968b705c9865f1ca44d18c51eb47808",
+  "notes": "Modeling stage of the author's Craigslist used-car pricing pipeline: trims price outliers (3000-70000), log-transforms price and odometer, then fits the two PROC REG models (a collinearity/VIF diagnostic and a diagnostic-plots model, both logprice on logodometer + year) and the two PROC GLM ANOVAs (logprice by title_status, logprice by condition) exactly as the author wrote them. Seeded with a 20-row already-imputed sample carrying the same columns as the author's cleaned project_new1 dataset, standing in for the full cleaning pipeline (see t001_data_cleaning_impute) so the models run standalone."
+}

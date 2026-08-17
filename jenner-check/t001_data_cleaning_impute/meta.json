@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_cleaning_impute",
+  "source_file": "BUAN6337_PROJECT_GROUP 3.sas",
+  "source_blob_sha": "abc39da2ef0809e0dc9423bd02ed22a0d4de5f57",
+  "source_commit": "235cb7a5e968b705c9865f1ca44d18c51eb47808",
+  "notes": "Data-cleaning + imputation stage of the author's Craigslist used-car pricing pipeline: drops unused columns, deletes price=0 and all-missing rows, checks/imputes missing year (median) and odometer (mean, by year), then fills missing categorical fields (manufacturer/condition/cylinders/title_status/transmission/drive/size/type) with the author's own defaults. The original PROC IMPORT reads a ~450k-row Craigslist listing CSV from a hardcoded local Windows path (Kaggle craigslist-carstrucks-data schema); replaced here with a 20-row inline sample carrying the same columns, including deliberately missing values so the imputation logic actually exercises its branches. Every statement after the data step is the author's own code, unmodified."
+}
