@@ -1,0 +1,51 @@
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss
+ --------------------------
+ id             17        0
+ price          17        0
+ year           16        1
+ odometer       16        1
+ --------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss
+ --------------------------
+ id             17        0
+ price          17        0
+ year           17        0
+ odometer       16        1
+ --------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss
+ --------------------------
+ id             17        0
+ price          17        0
+ year           17        0
+ odometer       17        0
+ --------------------------
+
+
+price    year  manufacturer  condition    cylinders    fuel  odometer  title_status  transmission  drive       size   type
+-----  ------  ------------  ---------  -----------  ------  --------  ------------  ------------  -----  ---------  -----
+ 3200    2005  chevrolet     fair       4 cylinders  gas       190000  salvage       automatic     fwd    mid-size   sedan
+ 5100    2007  honda         fair       4 cylinders  gas       150000  clean         manual        fwd    compact    sedan
+ 8700    2008  dodge         fair       8 cylinders  gas       175000  rebuilt       automatic     4wd    full-size  truck
+ 6200    2009  ford          fair       6 cylinders  gas       160000  clean         automatic     fwd    mid-size   sedan
+ 8995    2010  toyota        fair       4 cylinders  gas       142000  clean         automatic     fwd    mid-size   sedan
+ 9800    2011  jeep          good       6 cylinders  gas       105000  clean         manual        4wd    mid-size   SUV
+12300    2012  nissan        good       6 cylinders  gas        88000  clean         automatic     fwd    mid-size   sedan
+15500    2013  ford          good       6 cylinders  gas        98000  clean         automatic     4wd    full-size  truck
+ 4500  2013.5  ford          good       4 cylinders  gas            0  clean         automatic     4wd    mid-size   SUV
+14800    2014  honda         good       4 cylinders  gas        95000  clean         automatic     fwd    mid-size   sedan
+16400    2015  ford          good       6 cylinders  gas        80000  clean         automatic     4wd    mid-size   SUV
+17250    2016  subaru        good       6 cylinders  gas        72000  clean         automatic     4wd    mid-size   SUV
+19999    2017  toyota        excellent  6 cylinders  gas        50000  clean         automatic     4wd    mid-size   truck
+21999    2018  chevrolet     excellent  8 cylinders  gas        45000  clean         automatic     4wd    full-size  truck
+26500    2019  ram           excellent  8 cylinders  diesel     30000  clean         automatic     4wd    full-size  truck
+23800    2019  jeep          excellent  6 cylinders  gas        28000  clean         automatic     4wd    mid-size   SUV
+31500    2020  gmc           excellent  8 cylinders  gas        15000  clean         automatic     4wd    full-size  truck
+

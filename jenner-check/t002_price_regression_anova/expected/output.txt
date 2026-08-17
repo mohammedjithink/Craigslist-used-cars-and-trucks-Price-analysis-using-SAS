@@ -1,0 +1,131 @@
+                                                Collinearity Diagnostics
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: logprice                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2         6.15591      3.07795     47.20    <.0001
+Error                  17         1.10867      0.06522                    
+Corrected Total        19         7.26457                                 
+
+Root MSE           0.25537    R-Square            0.8474
+Dependent Mean       9.48881    Adj R-Sq            0.8294
+Coeff Var          2.69132
+
+                                        Parameter Estimates                                         
+
+Variable           DF    Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation
+-----------  --------  ----------  --------------  --------  --------  ---------  ------------------
+Intercept           1  -229.21137        74.44904     -3.08    0.0068          .                   .
+logodometer         1    -0.04888         0.22337     -0.22    0.8294    0.13144             7.60827
+year                1     0.11879         0.03581      3.32    0.0041    0.13144             7.60827
+
+                             logprice-logodometer & year Model - Generate Diagnostic Plots
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: logprice                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2         6.15591      3.07795     47.20    <.0001
+Error                  17         1.10867      0.06522                    
+Corrected Total        19         7.26457                                 
+
+Root MSE           0.25537    R-Square            0.8474
+Dependent Mean       9.48881    Adj R-Sq            0.8294
+Coeff Var          2.69132
+
+                         Parameter Estimates                         
+
+Variable           DF    Estimate  Standard Error   t Value  Pr > |t|
+-----------  --------  ----------  --------------  --------  --------
+Intercept           1  -229.21137        74.44904     -3.08    0.0068
+logodometer         1    -0.04888         0.22337     -0.22    0.8294
+year                1     0.11879         0.03581      3.32    0.0041
+
+               Output Statistics               
+
+     Obs  Dep Var logprice  Predicted  Residual
+--------  ----------------  ---------  --------
+       1            9.6486     9.3604    0.2882
+       2            9.1044     8.9858    0.1186
+       3            9.9988     9.9924    0.0064
+       4            9.4174     9.2468    0.1705
+       5           10.1849    10.1310    0.0539
+       6            9.1901     9.1194    0.0707
+       7            9.7556     9.7318    0.0238
+       8            8.7323     8.8612   -0.1289
+       9           10.3577    10.2837    0.0741
+      10            8.0709     8.3776   -0.3067
+      11            9.6024     9.4807    0.1217
+      12            9.9034     9.8684    0.0350
+      13            8.8956     9.7346   -0.8390
+      14            9.0711     8.7380    0.3330
+      15           10.0774    10.1344   -0.0569
+      16            8.5370     8.6268   -0.0898
+      17            9.7050     9.6079    0.0972
+      18           10.2716    10.2696    0.0020
+      19            9.3237     9.3645   -0.0408
+      20            9.9282     9.8612    0.0670
+
+                             logprice-logodometer & year Model - Generate Diagnostic Plots
+
+              The GLM Procedure              
+           Class Level Information           
+
+Class           Levels  Values               
+------------  --------  ---------------------
+title_status         3  clean rebuilt salvage
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                            The GLM Procedure                             
+                       Dependent Variable: logprice                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2         2.37214      1.18607      4.12    0.0347
+Error                  17         4.89244      0.28779                    
+Corrected Total        19         7.26457                                 
+
+R-Square  Coeff Var  Root MSE  logprice Mean
+--------  ---------  --------  -------------
+0.326535    5.65362  0.536461       9.488807
+
+Source              DF  Type III SS  Mean Square   F Value    Pr > F
+------------  --------  -----------  -----------  --------  --------
+title_status         2      2.37214      1.18607      4.12    0.0347
+
+                             logprice-logodometer & year Model - Generate Diagnostic Plots
+
+           The GLM Procedure            
+        Class Level Information         
+
+Class        Levels  Values             
+---------  --------  -------------------
+condition         3  excellent fair good
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                            The GLM Procedure                             
+                       Dependent Variable: logprice                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2         5.57144      2.78572     27.97    <.0001
+Error                  17         1.69313      0.09960                    
+Corrected Total        19         7.26457                                 
+
+R-Square  Coeff Var  Root MSE  logprice Mean
+--------  ---------  --------  -------------
+0.766933    3.32590  0.315588       9.488807
+
+Source           DF  Type III SS  Mean Square   F Value    Pr > F
+---------  --------  -----------  -----------  --------  --------
+condition         2      5.57144      2.78572     27.97    <.0001
+
